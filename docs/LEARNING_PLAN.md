@@ -60,12 +60,12 @@ and lands as its own pull request so the diff *is* the lesson.
 
 ### Part 1: React on its own (no map yet)
 
-**Step 0: Project setup** *(done in this PR)*
+**Step 0: Project setup** *(done)*
 - Concepts: Vite dev server, how `index.html` → `main.tsx` → `App.tsx` fit
   together, what JSX compiles to, `StrictMode`.
 - You build: nothing yet. Run it, read the files, change the text.
 
-**Step 1: Components and props**
+**Step 1: Components and props** *(done)*
 - Concepts: splitting UI into components, props as function parameters,
   typing props with TypeScript, `children`, rendering lists with `key`.
 - You build: the static app shell (Toolbar, Sidebar, MapArea placeholder,
