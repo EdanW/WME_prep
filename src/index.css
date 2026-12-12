@@ -1,0 +1,22 @@
+/* Global styles. We keep these tiny; each lesson adds what it needs. */
+:root {
+  font-family: system-ui, sans-serif;
+  color: #1f2933;
+  background: #f5f7fa;
+}
+
+body {
+  margin: 0;
+}
+
+.app {
+  max-width: 640px;
+  margin: 4rem auto;
+  padding: 0 1rem;
+}
+
+code {
+  background: #e4e7eb;
+  padding: 0.1rem 0.3rem;
+  border-radius: 4px;
+}
