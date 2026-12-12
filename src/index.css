@@ -1,4 +1,4 @@
-/* Global styles. We keep these tiny; each lesson adds what it needs. */
+/* Global styles. We keep these small; each lesson adds what it needs. */
 :root {
   font-family: system-ui, sans-serif;
   color: #1f2933;
@@ -9,14 +9,71 @@ body {
   margin: 0;
 }
 
-.app {
-  max-width: 640px;
-  margin: 4rem auto;
-  padding: 0 1rem;
+/* The shell is a CSS grid: toolbar on top, map + sidebar in the middle,
+   status bar at the bottom. */
+.app-shell {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  grid-template-rows: auto 1fr auto;
+  grid-template-areas:
+    'toolbar toolbar'
+    'map sidebar'
+    'status status';
+  height: 100vh;
 }
 
-code {
+.toolbar {
+  grid-area: toolbar;
+  display: flex;
+  gap: 0.5rem;
+  padding: 0.5rem;
+  background: #33ccff;
+}
+
+.toolbar-spacer {
+  flex: 1;
+}
+
+.map-area {
+  grid-area: map;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #d9e2ec;
+}
+
+.sidebar {
+  grid-area: sidebar;
+  overflow-y: auto;
+  border-left: 1px solid #cbd2d9;
+  background: white;
+}
+
+.panel {
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid #e4e7eb;
+}
+
+.panel-title {
+  margin: 0 0 0.5rem;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  color: #52606d;
+}
+
+.layer-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.status-bar {
+  grid-area: status;
+  padding: 0.25rem 0.5rem;
+  font-size: 0.8rem;
   background: #e4e7eb;
-  padding: 0.1rem 0.3rem;
-  border-radius: 4px;
+}
+
+.muted {
+  color: #7b8794;
 }

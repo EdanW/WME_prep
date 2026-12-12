@@ -11,4 +11,4 @@ npm install
 npm run dev
 ```
 
-Current step: **Step 0, project setup** ([lesson](docs/lessons/00-setup.md)).
+Current step: **Step 1, components and props** ([lesson](docs/lessons/01-components.md)).
